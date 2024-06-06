@@ -1,2 +1,4 @@
-#---desde una sesión SSH
+#---desde una sesión SSH:
+
+
 shutdownsys halt
