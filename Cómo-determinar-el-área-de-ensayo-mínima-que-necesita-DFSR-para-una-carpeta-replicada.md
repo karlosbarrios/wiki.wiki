@@ -1,4 +1,4 @@
-# # La cuota de área de almacenamiento provisional debe ser tan grande como los 32 archivos más grandes de la carpeta replicada.
+## La cuota de área de almacenamiento provisional debe ser tan grande como los 32 archivos más grandes de la carpeta replicada.
 
 ## ¿Cómo encuentra estos archivos X más grandes?
 
