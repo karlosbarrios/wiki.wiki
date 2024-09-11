@@ -23,4 +23,4 @@ start of authority
 
 ver quienes están logueados
 `who`
-`w`
+`w` además muestra el tiempo  que tiene de estar iniciado el server
