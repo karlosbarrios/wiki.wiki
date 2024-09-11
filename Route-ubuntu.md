@@ -20,3 +20,7 @@ start of authority
 `host -t SOA ejemplo.com`
 `host -a ejemplo.com`
 `dig localhost.localdomain`
+
+ver quienes están logueados
+`who`
+`w`
