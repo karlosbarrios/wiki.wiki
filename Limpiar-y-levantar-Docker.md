@@ -1,4 +1,4 @@
-docker compose down
+docker compose down \n
 docker rm -f reverse-proxy || true
 docker rmi -f reverse-proxy-reverse-proxy || true
 docker rmi -f nginx:latest nginx:stable || true
